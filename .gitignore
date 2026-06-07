@@ -1,0 +1,26 @@
+# Python
+backend/venv/
+venv/
+
+# React
+frontend/node_modules/
+node_modules/
+
+# Cache
+backend/cache/
+__pycache__/
+*.pyc
+
+# Data
+data/
+
+backend/.env
+
+# Environment
+.env
+
+# Uploads
+uploads/
+
+# Logs
+*.log
